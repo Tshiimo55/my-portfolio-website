@@ -1,0 +1,74 @@
+{
+  "name": "tshimologo-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website for Tshimologo Nchoe - Graduate Software Engineer",
+  "keywords": [
+    "portfolio",
+    "software-engineer",
+    "nextjs",
+    "react",
+    "typescript",
+    "tailwindcss"
+  ],
+  "author": "Tshimologo Nchoe <nchoetshimologo@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tshiimo55/portfolio-website"
+  },
+  "homepage": "https://tshimologo-portfolio.vercel.app",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,md,json}\"",
+    "check-types": "tsc --noEmit",
+    "analyze": "ANALYZE=true next build",
+    "preview": "next build && next start"
+  },
+  "dependencies": {
+    "clsx": "^2.0.0",
+    "emailjs-com": "^3.2.0",
+    "framer-motion": "^10.16.4",
+    "lucide-react": "^0.309.0",
+    "next": "^14.2.35",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-icons": "^4.12.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@next/bundle-analyzer": "^14.0.0",
+    "@types/node": "20.9.0",
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.1",
+    "@typescript-eslint/parser": "^6.13.1",
+    "autoprefixer": "^10.4.23",
+    "eslint": "^8.54.0",
+    "eslint-config-next": "14.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "postcss": "^8.5.6",
+    "prettier": "^3.1.0",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
